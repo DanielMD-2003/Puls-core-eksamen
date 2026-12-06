@@ -1,0 +1,67 @@
+/* Skrifttype */
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../fonts/InterVariable.ttf');
+    font-weight: 100 900;
+}
+
+/* Farver fra design system */
+
+:root {
+    --background: #101310;
+    --background-secondary: #191E1A;
+    --accent: #A6F4AE;
+    --accent-hover: #8CDA96;
+    --accent-pressed: #70C77C;
+    --text: #F4F5F2;
+    --text-muted: #B5BDB6;
+    --border: #49534B;
+}
+
+/* Reset styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Generel styling */
+
+body {
+    background-color: var(--background);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+}
+
+h1 {
+    font-family: Impact, sans-serif;
+    font-weight: normal;
+}
+
+h2 {
+    font-family: Impact, sans-serif;
+    font-weight: normal;
+}
+
+h3 {
+    font-family: Impact, sans-serif;
+    font-weight: normal;
+}
+
+a {
+    text-decoration: none;
+    color: var(--text);
+}
+
+button {
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
