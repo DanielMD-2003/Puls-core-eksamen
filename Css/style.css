@@ -371,3 +371,57 @@ img {
 .feature-icon:hover .default-icon {
     opacity: 0;
 }
+
+/* Produktsektion */
+.product-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 960px;
+    padding: 120px;
+    gap: 24px;
+}
+
+/* Produktbillede */
+.product-image {
+    width: 50%;
+}
+
+.product-image img {
+    width: 100%;
+}
+
+/* Produktinformation */
+.product-content {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 32px;
+}
+
+/* Produktoverskrift */
+.product-content h2 {
+    font-size: 80px;
+    line-height: 88px;
+}
+
+/* Produktbeskrivelse */
+.product-description {
+    font-size: 20px;
+    line-height: 32px;
+    color: var(--text-muted);
+}
+
+/* Produktpris */
+.product-price {
+    font-size: 32px;
+    font-weight: 600;
+}
+
+/* Skillelinje */
+.product-divider {
+    width: 100%;
+    border: none;
+    border-top: 1px solid var(--border);
+}
