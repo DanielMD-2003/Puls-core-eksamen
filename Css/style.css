@@ -523,3 +523,147 @@ img {
     width: 35px;
     height: 35px;
 }
+
+/* Aktivitetssektion */
+.activities-section {
+    background-color: var(--background-secondary);
+    padding: 96px;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+}
+
+/* Introduktion til aktiviteter */
+.activities-intro {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+/* Aktivitetssektionens overskrift */
+.activities-intro h2 {
+    font-size: 80px;
+    line-height: 88px;
+}
+
+/* Aktivitetssektionens brødtekst */
+.activities-description {
+    font-size: 20px;
+    line-height: 32px;
+    color: var(--text-muted);
+    max-width: 606px;
+}
+
+/* Container til aktivitetskort */
+.activities-container {
+    display: flex;
+    gap: 24px;
+    overflow-x: auto;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+/* Aktivitetskortene */
+.activity-card {
+    width: 480px;
+    height: 600px;
+    flex-shrink: 0;
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    transition: transform 150ms ease-in;
+}
+
+.activity-card:hover {
+    transform: scale(1.03);
+}
+
+/* Aktivitetskortets baggrundsbillede */
+.activity-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Aktivitetskortets indhold */
+.activity-content {
+    position: absolute;
+    bottom: 32px;
+    left: 32px;
+    right: 32px;
+}
+
+/* Overskrift og plusknap */
+.activity-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.activity-heading h3 {
+    font-size: 32px;
+}
+
+/* Plus- og minusknap */
+.activity-button {
+    width: 56px;
+    height: 56px;
+    flex-shrink: 0;
+    background-color: transparent;
+    border: none;
+    transition: transform 150ms ease-in;
+
+}
+
+.activity-button img {
+    width: 100%;
+    height: 100%;
+}
+
+.activity-button:hover {
+    transform: scale(1.08);
+}
+
+/* Plus- og minusknap */
+.activity-button {
+    width: 56px;
+    height: 56px;
+    flex-shrink: 0;
+    background-color: transparent;
+    border: none;
+    transition: transform 150ms ease-in;
+}
+
+.activity-button img {
+    width: 100%;
+    height: 100%;
+}
+
+/* Knappens hover-effekt */
+.activity-button:hover {
+    transform: scale(1.08);
+}
+
+/* Plusikonets pressed-tilstand */
+.activity-button:active img {
+    content: url('../img/Ikon/plus-knap-klikkede.svg');
+}
+
+/* Minusikon når aktivitetskortet er åbent */
+.activity-card.open .activity-button img {
+    content: url('../img/Ikon/minus-knap.svg');
+}
+
+/* Minusikonets pressed-tilstand */
+.activity-card.open .activity-button:active img {
+    content: url('../img/Ikon/minus-knap-klikkede.svg');
+}
+
+/* Aktivitetskortets informationstekst */
+.activity-info {
+    display: none;
+}
