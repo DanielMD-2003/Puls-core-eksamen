@@ -710,3 +710,97 @@ img {
     font-size: 16px;
     color: var(--text-muted);
 }
+
+/* PULSE App-sektion */
+.app-section {
+    background-color: var(--background);
+    min-height: 960px;
+    padding: 120px 96px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+/* Venstre kolonne med telefonbillede */
+.app-image {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Højre kolonne med appens informationer */
+.app-content {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+/* App-sektionens overskrift */
+.app-content h2 {
+    font-size: 80px;
+    line-height: 88px;
+}
+
+/* App-sektionens brødtekst */
+.app-description {
+    font-size: 20px;
+    line-height: 32px;
+    color: var(--text-muted);
+}
+
+/* Container til appens funktioner */
+.app-features {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Appens enkelte funktioner */
+.app-feature {
+    width: 100%;
+    border-bottom: 1px solid var(--border);
+}
+/* Funktionens overskrift og ikoner */
+.app-feature-heading {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-height: 64px;
+}
+
+/* Funktionens ikon */
+.app-feature-icon {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+/* Funktionens overskrift */
+.app-feature-heading h3 {
+    font-family: 'Inter', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    flex-grow: 1;
+}
+
+/* Appens plus- og minusknap */
+.app-button {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    background-color: transparent;
+    border: none;
+}
+
+.app-button img {
+    width: 100%;
+    height: 100%;
+}
+/* Appens informationstekster */
+.app-feature-info {
+    display: none;
+}
