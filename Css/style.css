@@ -490,3 +490,36 @@ img {
     border-radius: 50%;
     background-color: #454E35;
 }
+
+/* Tilføj til kurv-knap */
+.add-to-cart {
+    width: 100%;
+    max-width: 600px;
+    height: 64px;
+    background-color: var(--accent);
+    color: var(--background);
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    transition: transform 75ms ease-out;
+}
+/* Hover på købsknappen */
+.add-to-cart:hover {
+    transform: scale(1.03);
+}
+
+/* Købsknappen mens den trykkes ned */
+.add-to-cart:active {
+    transform: scale(1.03);
+    background-color: var(--accent-pressed);
+}
+/* Indkøbskurvsikon i købsknappen */
+.add-to-cart img {
+    width: 35px;
+    height: 35px;
+}
