@@ -175,8 +175,8 @@ img {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 80px 120px;
-    min-height: 948px;
+    padding: 32px 120px;
+    min-height: calc(100vh - 168px);
     gap: 24px;
 }
 
@@ -196,6 +196,8 @@ img {
 
 .hero-image img {
     width: 100%;
+    max-height: calc(100vh - 232px);
+    object-fit: contain;
 }
 /* Lille introduktionstekst */
 .intro-tekst {
@@ -242,4 +244,47 @@ img {
 .hero-buy-button:active {
     transform: scale(1.03);
     background-color: var(--accent-pressed);
+}
+/* Logobånd */
+.logo-band {
+    height: 80px;
+    background-color: var(--background);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+/* Container til begge logogrupper */
+.logo-track {
+    display: flex;
+    width: max-content;
+    flex-shrink: 0;
+    animation: logo-scroll 10s linear infinite;
+}
+/* Gruppe af logoer */
+.logo-group {
+    display: flex;
+    align-items: center;
+    gap: 64px;
+    padding-right: 64px;
+}
+
+/* Logoernes størrelse */
+.logo-group img {
+    width: 144px;
+    height: 32px;
+    object-fit: contain;
+}
+
+/* Animation af logobånd */
+@keyframes logo-scroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-33.333333%);
+    }
 }
