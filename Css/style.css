@@ -425,3 +425,68 @@ img {
     border: none;
     border-top: 1px solid var(--border);
 }
+
+/* Farvevælger */
+.product-colors {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.product-colors p {
+    font-size: 16px;
+}
+
+/* Placering af farveknapper */
+.color-buttons {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+/* Farveknappernes ring */
+.color-button {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Markering af den valgte farve */
+.selected-color {
+    border: 2px solid var(--accent);
+}
+
+/* Farveknap mens den trykkes ned */
+.color-button:active {
+    transform: scale(1.1);
+    border-color: var(--accent-pressed);
+}
+
+/* Graphite Black */
+.black-color {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #292929;
+}
+
+/* Sand Beige */
+.beige-color {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #C3B29A;
+}
+
+/* Military Green */
+.green-color {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #454E35;
+}
