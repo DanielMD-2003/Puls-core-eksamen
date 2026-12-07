@@ -43,3 +43,21 @@ greenButton.addEventListener("click", function () {
     beigeButton.classList.remove("selected-color");
     greenButton.classList.add("selected-color");
 });
+
+// Hent alle aktivitetskort
+const activityCards = document.querySelectorAll(".activity-card");
+
+// Gennemgå hvert aktivitetskort
+activityCards.forEach(function (card) {
+
+    // Find knappen i det enkelte kort
+    const button = card.querySelector(".activity-button");
+
+    // Åbn eller luk kortet ved klik
+    button.addEventListener("click", function () {
+
+        card.classList.toggle("open");
+
+    });
+
+});

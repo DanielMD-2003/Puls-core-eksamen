@@ -665,5 +665,48 @@ img {
 
 /* Aktivitetskortets informationstekst */
 .activity-info {
-    display: none;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 300ms ease-in, opacity 300ms ease-in;
+}
+
+/* Informationstekst når kortet er åbent */
+.activity-card.open .activity-info {
+    max-height: 160px;
+    opacity: 1;
+}
+
+/* Informationstekstens overskrift */
+.activity-info h4 {
+    color: var(--accent);
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 16px;
+    margin-bottom: 8px;
+}
+
+/* Informationstekstens brødtekst */
+.activity-info p {
+    color: var(--text-muted);
+    font-size: 16px;
+    line-height: 24px;
+}
+
+/* Scrollindikator */
+.scroll-indicator {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.scroll-indicator img {
+    width: 24px;
+    height: 24px;
+}
+
+.scroll-indicator p {
+    font-size: 16px;
+    color: var(--text-muted);
 }
