@@ -288,3 +288,86 @@ img {
         transform: translateX(-33.333333%);
     }
 }
+/* Produktets funktioner sektion */
+.features-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 464px;
+    padding: 48px 120px;
+    gap: 24px;
+    background: linear-gradient(
+        to bottom,
+        var(--background-secondary) 0%,
+        transparent 85%
+    );
+}
+
+/* Placering af de enkelte funktioner */
+.feature {
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 224px;
+}
+
+/* Funktionernes overskrifter */
+.feature h2 {
+    font-size: 32px;
+    margin-top: 24px;
+    margin-bottom: 8px;
+}
+
+/* Funktionernes brødtekst */
+.feature p {
+    font-size: 16px;
+    color: var(--text-muted);
+}
+
+/* Skillelinjer mellem funktionerne */
+.feature {
+    border-right: 1px solid #343D36;
+}
+
+.feature:last-child {
+    border-right: none;
+}
+
+/* Container til funktionernes ikoner */
+.feature-icon {
+    position: relative;
+    width: 64px;
+    height: 64px;
+}
+
+/* Størrelse og placering af ikoner */
+.feature-icon img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+}
+
+/* Skjul hover-ikonet indtil andet sker */
+.hover-icon {
+    opacity: 0;
+    transition: opacity 150ms ease-out;
+}
+
+.default-icon {
+    opacity: 1;
+    transition: opacity 150ms ease-out;
+}
+/* Farveændring ved hover på ikonerne */
+.feature-icon:hover .hover-icon {
+    opacity: 1;
+}
+
+.feature-icon:hover .default-icon {
+    opacity: 0;
+}
