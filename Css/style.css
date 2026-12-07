@@ -170,3 +170,66 @@ img {
     width: 40px;
     height: 40px;
 }
+/* Hero-sektion opsætning */
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 120px;
+    min-height: 948px;
+    gap: 24px;
+}
+
+/* Hero-sektionens tekstindhold */
+.hero-content {
+    width: 42%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+/* Hero-sektionens produktbillede */
+.hero-image {
+    width: 58%;
+}
+
+.hero-image img {
+    width: 100%;
+}
+/* Lille introduktionstekst */
+.intro-tekst {
+    color: var(--accent);
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 1.6px;
+}
+
+/* Grønne punktummer i overskrifter */
+.green-dot {
+    color: var(--accent);
+}
+
+/* Hero-sektionens hovedoverskrift */
+.hero-content h1 {
+    font-size: 112px;
+    line-height: 112px;
+}
+
+/* Hero-sektionens brødtekst */
+.hero-description {
+    font-size: 20px;
+    line-height: 32px;
+    color: var(--text-muted);
+}
+/* Hero-sektionens købsknap */
+.hero-buy-button {
+    background-color: var(--accent);
+    color: var(--background);
+    border: none;
+    border-radius: 8px;
+    height: 56px;
+    padding: 0 32px;
+    font-size: 16px;
+    font-weight: 600;
+}
