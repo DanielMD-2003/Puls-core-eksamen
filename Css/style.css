@@ -1023,6 +1023,7 @@ img {
     height: 24px;
     background-color: transparent;
     border: none;
+    transition: transform 150ms ease-in;
 }
 
 .social-button img {
@@ -1057,6 +1058,7 @@ img {
     font-weight: 400;
     letter-spacing: 1.6px;
     text-align: left;
+    transition: color 150ms ease-in;
 }
 
 /* Footerens copyright-område */
@@ -1077,4 +1079,58 @@ img {
     display: flex;
     flex-direction: column;
     gap: 24px;
+}
+
+/* Hover-effekt på sociale medier */
+.social-button:hover {
+    transform: scale(1.25);
+}
+
+/* YouTube hover */
+#youtube-button:hover img {
+    content: url('../img/Logo/youtube-logo-hover.svg');
+}
+
+/* Facebook hover */
+#facebook-button:hover img {
+    content: url('../img/Logo/facebook-logo-hover.svg');
+}
+
+/* Instagram hover */
+#instagram-button:hover img {
+    content: url('../img/Logo/instagram-logo-hover.svg');
+}
+
+/* Pressed-effekt på sociale medier */
+.social-button:active {
+    transform: scale(1.25);
+    transition: none;
+}
+
+/* YouTube pressed */
+#youtube-button:active img {
+    content: url('../img/Logo/youtube-logo-klikkede.svg');
+}
+
+/* Facebook pressed */
+#facebook-button:active img {
+    content: url('../img/Logo/facebook-logo-klikkede.svg');
+}
+
+/* Instagram pressed */
+#instagram-button:active img {
+    content: url('../img/Logo/instagram-logo-klikkede.svg');
+}
+
+/* Hover-effekt på footerens tekstknapper */
+.footer-link:hover {
+    color: var(--accent);
+    text-decoration: underline;
+}
+
+/* Pressed-effekt på footerens tekstknapper */
+.footer-link:active {
+    color: var(--accent-pressed);
+    text-decoration: underline;
+    transition: none;
 }
