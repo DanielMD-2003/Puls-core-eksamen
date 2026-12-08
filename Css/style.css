@@ -876,3 +876,91 @@ img {
 #app-goals .app-feature-heading:hover .app-feature-icon {
     content: url('../img/Ikon/mal-gron-ikon.svg');
 }
+
+/* Anmeldelsessektion */
+.reviews-section {
+    background-color: var(--background-secondary);
+    min-height: 600px;
+    padding: 80px 96px;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+}
+
+/* Anmeldelsessektionens overskrift */
+.reviews-intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+}
+
+.reviews-intro h2 {
+    font-size: 64px;
+    line-height: 72px;
+}
+
+/* Container til anmeldelseskortene */
+.reviews-container {
+    display: flex;
+    gap: 24px;
+}
+
+/* Anmeldelseskort */
+.review-card {
+    width: 33.33%;
+    min-height: 280px;
+    background-color: var(--background);
+    border-radius: 8px;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* Anmeldelsernes stjerner */
+.review-stars {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-bottom: 24px;
+}
+
+.review-stars img {
+    width: 24px;
+    height: 24px;
+}
+
+/* Anmeldelsens overskrift */
+.review-card h3 {
+    font-family: 'Inter', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 28px;
+    margin-bottom: 8px;
+}
+
+/* Anmeldelsestekst */
+.review-description {
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--text-muted);
+}
+
+/* Anmeldelsens skillelinje */
+.review-divider {
+    width: 100%;
+    border: none;
+    border-top: 1px solid var(--border);
+    margin-top: auto;
+    margin-bottom: 16px;
+}
+
+/* Anmelderens navn */
+.review-author {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    color: var(--text);
+}
