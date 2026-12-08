@@ -61,6 +61,8 @@ activityCards.forEach(function (card) {
     });
 
 });
+// Hent telefonbilledet
+const appPhone = document.querySelector("#app-phone");
 
 // Hent alle appens funktioner
 const appFeatures = document.querySelectorAll(".app-feature");
@@ -77,12 +79,16 @@ appFeatures.forEach(function (feature) {
     // Åbn eller luk funktionen ved klik
     button.addEventListener("click", function () {
 
-        if (openAppFeature === feature) {
+       if (openAppFeature === feature) {
 
-            feature.classList.remove("open");
-            openAppFeature = null;
+    feature.classList.remove("open");
+    openAppFeature = null;
 
-        } else {
+    // Vis telefonens forside
+    appPhone.src = "img/Ikon/telefon-display-forside.png";
+    appPhone.alt = "PULSE App home screen";
+
+} else {
 
             appFeatures.forEach(function (item) {
                 item.classList.remove("open");
@@ -90,6 +96,29 @@ appFeatures.forEach(function (feature) {
 
             feature.classList.add("open");
             openAppFeature = feature;
+
+            // Skift telefonbillede efter den valgte funktion
+if (feature.id === "app-activity") {
+
+    appPhone.src = "img/Ikon/telefon-display-activity-performance.png";
+    appPhone.alt = "PULSE App activity and performance screen";
+
+} else if (feature.id === "app-sleep") {
+
+    appPhone.src = "img/Ikon/telefon-display-sove-png.png";
+    appPhone.alt = "PULSE App sleep and recovery screen";
+
+} else if (feature.id === "app-heart") {
+
+    appPhone.src = "img/Ikon/telefon-display-heartrate.png";
+    appPhone.alt = "PULSE App heart rate screen";
+
+} else if (feature.id === "app-goals") {
+
+    appPhone.src = "img/Ikon/telefon-display-mal.png";
+    appPhone.alt = "PULSE App goals and progress screen";
+
+}
 
         }
 
