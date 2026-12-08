@@ -785,6 +785,12 @@ img {
     font-size: 20px;
     font-weight: 600;
     flex-grow: 1;
+    transition: color 200ms ease-out;
+}
+
+/* Grøn overskrift ved hover */
+.app-feature-heading:hover h3 {
+    color: var(--accent);
 }
 
 /* Appens plus- og minusknap */
@@ -794,6 +800,12 @@ img {
     flex-shrink: 0;
     background-color: transparent;
     border: none;
+    transition: transform 150ms ease-out;
+}
+
+/* Knappens hover-effekt */
+.app-button:hover {
+    transform: scale(1.08);
 }
 
 .app-button img {
@@ -803,4 +815,20 @@ img {
 /* Appens informationstekster */
 .app-feature-info {
     display: none;
+}
+/* Grønne funktionsikoner ved hover */
+#app-activity .app-feature-heading:hover .app-feature-icon {
+    content: url('../img/Ikon/pulse-gron-ikon.svg');
+}
+
+#app-sleep .app-feature-heading:hover .app-feature-icon {
+    content: url('../img/Ikon/moon-gron-ikon.svg');
+}
+
+#app-heart .app-feature-heading:hover .app-feature-icon {
+    content: url('../img/Ikon/hjerte-gron-ikon.svg');
+}
+
+#app-goals .app-feature-heading:hover .app-feature-icon {
+    content: url('../img/Ikon/mal-gron-ikon.svg');
 }
