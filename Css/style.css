@@ -812,10 +812,54 @@ img {
     width: 100%;
     height: 100%;
 }
+
 /* Appens informationstekster */
 .app-feature-info {
-    display: none;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 200ms ease-out, opacity 200ms ease-out;
 }
+
+.app-feature-info p {
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--text-muted);
+    margin-left: 40px;
+    margin-bottom: 16px;
+}
+
+/* Åben tilstand */
+.app-feature.open .app-feature-info {
+    max-height: 160px;
+    opacity: 1;
+}
+
+.app-feature.open h3 {
+    color: var(--accent);
+}
+
+/* Grønne funktionsikoner i åben tilstand */
+#app-activity.open .app-feature-icon {
+    content: url('../img/Ikon/pulse-gron-ikon.svg');
+}
+
+#app-sleep.open .app-feature-icon {
+    content: url('../img/Ikon/moon-gron-ikon.svg');
+}
+
+#app-heart.open .app-feature-icon {
+    content: url('../img/Ikon/hjerte-gron-ikon.svg');
+}
+
+#app-goals.open .app-feature-icon {
+    content: url('../img/Ikon/mal-gron-ikon.svg');
+}
+
+.app-feature.open .app-button img {
+    content: url('../img/Ikon/enkel-minus-ikon.svg');
+}
+
 /* Grønne funktionsikoner ved hover */
 #app-activity .app-feature-heading:hover .app-feature-icon {
     content: url('../img/Ikon/pulse-gron-ikon.svg');

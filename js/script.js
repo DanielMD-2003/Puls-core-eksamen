@@ -61,3 +61,38 @@ activityCards.forEach(function (card) {
     });
 
 });
+
+// Hent alle appens funktioner
+const appFeatures = document.querySelectorAll(".app-feature");
+
+// Gem den funktion, der er åben
+let openAppFeature = null;
+
+// Gennemgå alle appens funktioner
+appFeatures.forEach(function (feature) {
+
+    // Find knappen i den enkelte funktion
+    const button = feature.querySelector(".app-button");
+
+    // Åbn eller luk funktionen ved klik
+    button.addEventListener("click", function () {
+
+        if (openAppFeature === feature) {
+
+            feature.classList.remove("open");
+            openAppFeature = null;
+
+        } else {
+
+            appFeatures.forEach(function (item) {
+                item.classList.remove("open");
+            });
+
+            feature.classList.add("open");
+            openAppFeature = feature;
+
+        }
+
+    });
+
+});
